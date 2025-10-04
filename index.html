@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Har Bir Dasturchi 2025-yilda O'rganishi Kerak Bo'lgan TOP 4 AI Ko'nikmasi</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&display=swap');
+
+        :root {
+            --primary-color: #6a11cb;
+            --secondary-color: #2575fc;
+            --background-color: #f0f2f5;
+            --card-bg-color: #ffffff;
+            --text-color: #333;
+            --heading-color: #1a1a2e;
+            --shadow-color: rgba(0, 0, 0, 0.1);
+        }
+
+        body {
+            font-family: 'Montserrat', sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: var(--background-color);
+            color: var(--text-color);
+            line-height: 1.7;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        /* --- Header Section --- */
+        .hero {
+            background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+            color: white;
+            padding: 80px 20px;
+            text-align: center;
+            border-bottom-left-radius: 50px;
+            border-bottom-right-radius: 50px;
+        }
+
+        .hero h1 {
+            font-size: 3rem;
+            margin-bottom: 20px;
+            font-weight: 700;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.2);
+        }
+
+        .hero p {
+            font-size: 1.2rem;
+            max-width: 800px;
+            margin: 0 auto;
+            font-weight: 400;
+        }
+
+        /* --- Skills Section --- */
+        .skills-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 30px;
+            margin-top: 50px;
+        }
+
+        .skill-card {
+            background: var(--card-bg-color);
+            border-radius: 15px;
+            box-shadow: 0 10px 20px var(--shadow-color);
+            padding: 30px;
+            display: flex;
+            flex-direction: column;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            opacity: 0;
+            transform: translateY(30px);
+            animation: fadeInUp 0.6s forwards;
+        }
+
+        .skill-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.15);
+        }
+
+        .skill-card-header {
+            display: flex;
+            align-items: center;
+            margin-bottom: 20px;
+        }
+
+        .skill-icon {
+            font-size: 2.5rem;
+            margin-right: 20px;
+            background: -webkit-linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .skill-card-title {
+            margin: 0;
+            font-size: 1.6rem;
+            font-weight: 600;
+            color: var(--heading-color);
+        }
+        
+        .skill-card-subtitle {
+            font-weight: bold;
+            color: var(--primary-color);
+            margin-bottom: 15px;
+        }
+
+        .skill-card h3 {
+            font-size: 1.2rem;
+            margin-top: 20px;
+            margin-bottom: 10px;
+            color: var(--heading-color);
+            border-left: 4px solid var(--secondary-color);
+            padding-left: 10px;
+        }
+
+        .skill-card ul {
+            list-style-type: '✓ ';
+            padding-left: 20px;
+            margin: 0;
+        }
+
+        .skill-card ul li {
+            margin-bottom: 10px;
+        }
+
+        .tech-stack {
+            margin-top: auto; /* Pushes tech stack to the bottom */
+            padding-top: 20px;
+        }
+
+        .tech-list {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            padding: 0;
+            list-style-type: none;
+        }
+
+        .tech-list li {
+            background-color: #eef4ff;
+            color: #3b82f6;
+            padding: 5px 12px;
+            border-radius: 20px;
+            font-size: 0.9rem;
+            font-weight: 600;
+        }
+
+        /* --- Call to Action Section --- */
+        .cta {
+            text-align: center;
+            margin: 80px 0;
+            padding: 60px 20px;
+            background: var(--card-bg-color);
+            border-radius: 20px;
+            box-shadow: 0 10px 20px var(--shadow-color);
+        }
+
+        .cta h2 {
+            font-size: 2.5rem;
+            color: var(--heading-color);
+            margin-bottom: 20px;
+        }
+        
+        .cta-icon {
+            font-size: 4rem;
+             background: -webkit-linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            margin-bottom: 20px;
+        }
+
+        .cta p {
+            font-size: 1.1rem;
+            margin-bottom: 30px;
+        }
+
+        .cta-button {
+            display: inline-block;
+            background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+            color: white;
+            padding: 15px 30px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 1.1rem;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            box-shadow: 0 5px 15px rgba(106, 17, 203, 0.4);
+        }
+
+        .cta-button:hover {
+            transform: scale(1.05);
+            box-shadow: 0 8px 25px rgba(106, 17, 203, 0.6);
+        }
+        
+        /* Animation */
+        @keyframes fadeInUp {
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        /* Staggered animation for cards */
+        .skill-card:nth-child(1) { animation-delay: 0.1s; }
+        .skill-card:nth-child(2) { animation-delay: 0.2s; }
+        .skill-card:nth-child(3) { animation-delay: 0.3s; }
+        .skill-card:nth-child(4) { animation-delay: 0.4s; }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .hero h1 {
+                font-size: 2.5rem;
+            }
+            .skills-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header class="hero">
+        <div class="container">
+            <h1>TOP 4 AI Ko'nikmasi</h1>
+            <p>Har bir dasturchi BU YIL o'rganishi kerak bo'lgan eng muhim sun'iy intellekt yo'nalishlari bilan tanishing va kelajak poygasida o'z o'rningizni egallang!</p>
+        </div>
+    </header>
+
+    <main class="container">
+        <section class="skills-grid">
+
+            <article class="skill-card">
+                <div class="skill-card-header">
+                    <span class="skill-icon">💬</span>
+                    <h2 class="skill-card-title">Prompt Engineering va LLM API Integratsiyasi</h2>
+                </div>
+                <p class="skill-card-subtitle">AI bilan "to'g'ri tilda" gaplashishni o'rganish</p>
+                <p>Dasturlaringizga ChatGPT yoki Gemini kabi kuchli tilli modellarni API orqali ulashni va ulardan maksimal natija olish uchun to'g'ri so'rov (prompt) yozishni o'zlashtiring.</p>
+                
+                <h3>Nima uchun muhim?</h3>
+                <ul>
+                    <li><strong>Hosildorlikni oshiradi:</strong> Kod yozish, test qilish va hujjatlashtirishni tezlashtiradi.</li>
+                    <li><strong>Yangi imkoniyatlar yaratadi:</strong> Intellektual chatbotlar, matn generatorlari va aqlli tahlil tizimlarini yarata olasiz.</li>
+                </ul>
+
+                <div class="tech-stack">
+                    <h3>Texnologiyalar:</h3>
+                    <ul class="tech-list">
+                        <li>OpenAI API</li>
+                        <li>Google Gemini API</li>
+                        <li>Anthropic Claude API</li>
+                        <li>LangChain</li>
+                    </ul>
+                </div>
+            </article>
+
+            <article class="skill-card">
+                <div class="skill-card-header">
+                    <span class="skill-icon">🧠</span>
+                    <h2 class="skill-card-title">RAG (Retrieval-Augmented Generation)</h2>
+                </div>
+                <p class="skill-card-subtitle">AI'ning "xotirasini" shaxsiy ma'lumotlar bilan kengaytirish</p>
+                <p>Modelni noldan qayta o'qitmasdan, unga o'zingizning shaxsiy yoki kompaniyangizga oid ma'lumotlarni (hujjatlar, maqolalar) berish texnikasi.</p>
+                
+                <h3>Nima uchun muhim?</h3>
+                <ul>
+                    <li><strong>Aniq javoblar:</strong> AI javoblari siz bergan ma'lumotlarga asoslanadi, bu esa "to'qima" (hallucination) javoblarni keskin kamaytiradi.</li>
+                    <li><strong>Dolzarblik:</strong> Modelga doimiy yangi ma'lumotlarni berib, uni zamonaviy holda saqlash imkonini beradi.</li>
+                </ul>
+
+                <div class="tech-stack">
+                    <h3>Texnologiyalar:</h3>
+                    <ul class="tech-list">
+                        <li>Pinecone</li>
+                        <li>ChromaDB</li>
+                        <li>Weaviate</li>
+                        <li>Embedding Modellari</li>
+                    </ul>
+                </div>
+            </article>
+
+            <article class="skill-card">
+                <div class="skill-card-header">
+                    <span class="skill-icon">☁️</span>
+                    <h2 class="skill-card-title">MLOps va Cloud AI Platformalari</h2>
+                </div>
+                 <p class="skill-card-subtitle">AI modellarini professional darajada boshqarish</p>
+                <p>Model yaratish – bu faqat boshlanishi. Uni real loyihada ishlashi, masshtablash (scaling), monitoring qilish va doimiy yangilab turish jarayoni MLOps deb ataladi.</p>
+                
+                <h3>Nima uchun muhim?</h3>
+                <ul>
+                    <li><strong>Ishonchlilik:</strong> AI loyihalarini "eksperiment"dan barqaror ishlaydigan professional mahsulotga aylantiradi.</li>
+                    <li><strong>Samaradorlik:</strong> Modelni joylashtirish (deployment) va boshqarish jarayonlarini avtomatlashtiradi.</li>
+                </ul>
+
+                <div class="tech-stack">
+                    <h3>Platformalar:</h3>
+                    <ul class="tech-list">
+                        <li>Google Vertex AI</li>
+                        <li>Amazon SageMaker</li>
+                        <li>Microsoft Azure ML</li>
+                        <li>Hugging Face Hub</li>
+                    </ul>
+                </div>
+            </article>
+
+            <article class="skill-card">
+                <div class="skill-card-header">
+                    <span class="skill-icon">🖼️🎵</span>
+                    <h2 class="skill-card-title">Multimodal AI (Ko'p modalli AI)</h2>
+                </div>
+                <p class="skill-card-subtitle">Matn, rasm, ovoz va video bilan ishlaydigan AI</p>
+                <p>Hozirgi AI modellari rasm, ovoz va video kabi turli formatdagi ma'lumotlarni tushuna oladi va yarata oladi. Matndan rasm yaratish yoki videoning mazmunini tahlil qilishni o'rganing.</p>
+                
+                <h3>Nima uchun muhim?</h3>
+                <ul>
+                    <li><strong>Cheksiz imkoniyatlar:</strong> Dasturlaringizning imkoniyatlarini keskin kengaytiradi va foydalanuvchilar uchun yangicha tajriba yaratadi.</li>
+                    <li><strong>Kelajak texnologiyasi:</strong> AI rivojlanishining eng qaynoq va istiqbolli yo'nalishlaridan biri.</li>
+                </ul>
+
+                <div class="tech-stack">
+                    <h3>Modellar:</h3>
+                    <ul class="tech-list">
+                        <li>GPT-4o</li>
+                        <li>Gemini 1.5 Pro</li>
+                        <li>Llama 3</li>
+                        <li>Stable Diffusion</li>
+                        <li>Midjourney</li>
+                    </ul>
+                </div>
+            </article>
+
+        </section>
+
+        <section class="cta">
+            <div class="cta-icon">🚀</div>
+            <h2>O'rganishni boshlashga tayyormisiz?</h2>
+            <p>Bu ko'nikmalar sizning karyerangizda katta o'zgarish yasashi aniq. 2025-yilda AI poygasida ortda qolmang!</p>
+            <a href="https://vibehub-uz.vercel.app/" class="cta-button">Hoziroq Boshlash</a>
+        </section>
+
+    </main>
+
+</body>
+</html>
